@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Moved to [`open-agent-kernel/terraform-aws-ak-common`](https://github.com/open-agent-kernel/terraform-aws-ak-common); registry source `open-agent-kernel/ak-common/aws`. This repository is archived and gets no new versions.
+
 # Open Agent Kernel - AWS Common Infrastructure Modules
 
 A collection of reusable Terraform modules for building AWS infrastructure, optimized for serverless and containerized applications.
